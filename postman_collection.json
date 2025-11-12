@@ -1,0 +1,90 @@
+{
+  "info": {
+    "name": "LiveSession2-CaseUnico-InteligenciaEmbutida",
+    "_postman_id": "9d4be0be-9c94-49af-8a18-0b5842b70b10",
+    "description": "Cole\u00e7\u00e3o para testar API de Telemetria com IA embutida",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Saude",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://127.0.0.1:8000/saude",
+          "host": [
+            "http://127.0.0.1:8000"
+          ],
+          "path": [
+            "saude"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Metricas",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://127.0.0.1:8000/metricas",
+          "host": [
+            "http://127.0.0.1:8000"
+          ],
+          "path": [
+            "metricas"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Telemetria - Normal",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"pressao\": 2.1, \"temperatura\": 68.0, \"vazao\": 15.5, \"nivel\": 0.48}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/telemetria",
+          "host": [
+            "http://127.0.0.1:8000"
+          ],
+          "path": [
+            "telemetria"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Telemetria - Anomalia",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"pressao\": 3.3, \"temperatura\": 86.2, \"vazao\": 22.5, \"nivel\": 0.18}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/telemetria",
+          "host": [
+            "http://127.0.0.1:8000"
+          ],
+          "path": [
+            "telemetria"
+          ]
+        }
+      }
+    }
+  ]
+}

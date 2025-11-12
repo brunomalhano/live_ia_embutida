@@ -1,0 +1,14 @@
+{
+  "versao_modelo": "1.0.0",
+  "algoritmo": "IsolationForest",
+  "features": [
+    "pressao",
+    "temperatura",
+    "vazao",
+    "nivel"
+  ],
+  "contamination": 0.038461538461538464,
+  "n_estimators": 200,
+  "random_state": 42,
+  "timestamp": "2025-11-12T14:22:00.943564"
+}
